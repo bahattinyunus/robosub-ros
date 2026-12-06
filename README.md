@@ -240,3 +240,7 @@ where `<workspace>` is either onboard or landside. If you would like to clean al
 ## Contributing
 
 To contribute to this repository, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
